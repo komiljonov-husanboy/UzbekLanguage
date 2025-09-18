@@ -1,0 +1,272 @@
+/* ================== UMUMIY STILLAR ================== */
+:root {
+    --primary-color: #0072b5; /* Moviy */
+    --secondary-color: #1eb53a; /* Yashil */
+    --accent-color: #ce1126; /* Qizil */
+    --text-dark: #333;
+    --text-light: #f4f4f4;
+    --background-color: #fcfdff;
+    --section-bg-color: #f8f9fa;
+    --header-font: 'Merriweather', serif;
+    --body-font: 'Roboto', sans-serif;
+    --border-radius: 12px;
+    --shadow: 0 10px 30px rgba(0, 114, 181, 0.1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: var(--body-font);
+    line-height: 1.7;
+    color: var(--text-dark);
+    background-color: var(--background-color);
+}
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+.section-container { padding: 100px 5%; text-align: center; }
+.section-container:nth-child(even) { background-color: var(--section-bg-color); }
+.section-title {
+    font-family: var(--header-font);
+    font-size: 2.8rem;
+    color: var(--primary-color);
+    margin-bottom: 15px; position: relative; display: inline-block;
+}
+.section-title::after {
+    content: ''; position: absolute; width: 60%; height: 3px;
+    background-color: var(--secondary-color);
+    bottom: -5px; left: 50%; transform: translateX(-50%);
+}
+.section-subtitle { font-size: 1.1rem; color: #666; max-width: 700px; margin: 0 auto 50px auto; }
+
+/* ================== NAVBAR ================== */
+#navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1rem 5%; position: fixed; top: 0; left: 0; width: 100%;
+    z-index: 1000; background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px); transition: all 0.3s ease;
+}
+#navbar.scrolled { padding: 0.7rem 5%; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+.logo { display: flex; align-items: center; font-family: var(--header-font); font-size: 1.5rem; font-weight: 700; color: var(--primary-color); }
+.logo img { height: 40px; margin-right: 10px; }
+.nav-links { display: flex; gap: 25px; }
+.nav-links li a { font-weight: 500; padding: 5px 10px; border-radius: 5px; transition: all 0.3s ease; position: relative; }
+.nav-links li a::after { content: ''; position: absolute; width: 0; height: 2px; background-color: var(--secondary-color); bottom: -2px; left: 50%; transform: translateX(-50%); transition: width 0.3s ease; }
+.nav-links li a:hover, .nav-links li a.active { color: var(--secondary-color); }
+.nav-links li a:hover::after, .nav-links li a.active::after { width: 100%; }
+.burger { display: none; cursor: pointer; }
+.burger div { width: 25px; height: 3px; background-color: var(--text-dark); margin: 5px; transition: all 0.3s ease; }
+
+/* ================== ASOSIY EKRAN ================== */
+#asosiy {
+    min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center;
+    color: var(--text-light);
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1547202352-095985223c34?q=80&w=2070') no-repeat center center/cover;
+}
+.asosiy-content h1 { font-family: var(--header-font); font-size: 4rem; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); }
+.asosiy-content p { font-size: 1.2rem; margin: 20px 0 30px 0; max-width: 600px; }
+.main-btn { display: inline-block; padding: 12px 30px; background-color: var(--secondary-color); color: var(--text-light); border-radius: 30px; font-weight: 500; transition: all 0.3s ease; border: 2px solid var(--secondary-color); }
+.main-btn:hover { background-color: transparent; transform: translateY(-3px); }
+
+/* ================== MUQOBIL SO'Z TOPUVCHI ================== */
+.word-finder-container {
+    display: grid; grid-template-columns: 2fr 1fr; gap: 30px;
+    max-width: 1100px; margin: 0 auto; text-align: left;
+}
+.word-finder-main, .word-finder-history {
+    background-color: #fff; padding: 30px;
+    border-radius: var(--border-radius); box-shadow: var(--shadow);
+}
+.input-group { display: flex; align-items: center; gap: 10px; border: 1px solid #ddd; border-radius: 30px; padding: 5px 5px 5px 15px; transition: all 0.3s ease; }
+.input-group:focus-within { border-color: var(--primary-color); box-shadow: 0 0 8px rgba(0, 114, 181, 0.2); }
+.input-group i { color: #aaa; }
+.input-group input { flex-grow: 1; border: none; outline: none; padding: 10px; font-size: 1rem; background: transparent; }
+.input-group button { border: none; background-color: var(--primary-color); color: white; padding: 10px 25px; border-radius: 30px; cursor: pointer; transition: background-color 0.3s ease; }
+.input-group button:hover { background-color: #005a91; }
+.result-box { margin-top: 20px; padding: 20px; border-radius: var(--border-radius); background-color: var(--section-bg-color); min-height: 150px; }
+.result-box .placeholder { color: #888; }
+.result-box h3 { color: var(--secondary-color); }
+.result-box strong { color: var(--primary-color); }
+.result-box .info { font-style: italic; color: #666; margin-top: 10px; font-size: 0.9rem; }
+.word-finder-history h3 { margin-bottom: 15px; color: var(--primary-color); }
+.word-finder-history ul { max-height: 200px; overflow-y: auto; margin-bottom: 15px; }
+.word-finder-history ul li { padding: 10px; border-bottom: 1px solid #eee; cursor: pointer; transition: background-color 0.2s; border-radius: 5px;}
+.word-finder-history ul li:hover { background-color: #f0f8ff; }
+.word-finder-history .no-history { color: #999; cursor: default; }
+#clearHistoryBtn { width: 100%; border: none; background-color: #ffdddd; color: var(--accent-color); padding: 10px; border-radius: 8px; cursor: pointer; transition: background-color 0.3s; }
+#clearHistoryBtn:hover { background-color: #ffc2c2; }
+#clearHistoryBtn i { margin-right: 5px; }
+
+/* ================== KIRILL-LOTIN ================== */
+.translit-container { display: flex; align-items: stretch; gap: 20px; max-width: 1200px; margin: 0 auto; }
+.translit-box { flex: 1; display: flex; flex-direction: column; background: #fff; border-radius: var(--border-radius); box-shadow: var(--shadow); overflow: hidden; }
+.box-header { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background-color: var(--section-bg-color); }
+.box-header h3 { color: var(--primary-color); }
+.copy-btn { background: none; border: 1px solid #ccc; color: #777; padding: 5px 10px; border-radius: 5px; cursor: pointer; transition: all 0.3s; }
+.copy-btn:hover { background: #e0e0e0; color: #333; }
+.copy-btn i { margin-right: 5px; }
+.translit-box textarea { width: 100%; height: 250px; padding: 20px; border: none; font-size: 1.1rem; resize: vertical; outline: none; background: transparent; }
+.translit-controls { display: flex; flex-direction: column; justify-content: center; gap: 15px; }
+.translit-controls button { width: 50px; height: 50px; border: none; border-radius: 50%; background-color: var(--secondary-color); color: white; font-size: 1.5rem; cursor: pointer; transition: all 0.3s ease; }
+.translit-controls button:hover { background-color: #1a9a31; transform: scale(1.1); box-shadow: 0 5px 10px rgba(0,0,0,0.2); }
+
+/* ================== VIDEO GALEREYA ================== */
+.video-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
+.video-card { position: relative; border-radius: var(--border-radius); overflow: hidden; cursor: pointer; box-shadow: var(--shadow); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.video-card:hover { transform: translateY(-8px); box-shadow: 0 15px 35px rgba(0, 114, 181, 0.15); }
+.video-thumbnail { width: 100%; height: 100%; object-fit: cover; display: block; background-color: #e0e0e0;}
+.video-card h3 { position: absolute; bottom: 0; left: 0; width: 100%; padding: 20px 15px 15px; background: linear-gradient(transparent, rgba(0,0,0,0.8)); color: white; margin: 0; }
+.play-icon { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 3rem; color: rgba(255, 255, 255, 0.85); transition: all 0.3s ease; text-shadow: 0 0 15px rgba(0,0,0,0.5); }
+.video-card:hover .play-icon { transform: translate(-50%, -50%) scale(1.2); color: white; }
+.popup { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.85); z-index: 2000; display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: opacity 0.3s ease, visibility 0.3s ease; }
+.popup.active { opacity: 1; visibility: visible; }
+.popup-content { position: relative; width: 90%; max-width: 800px; transform: scale(0.8); transition: transform 0.3s ease; }
+.popup.active .popup-content { transform: scale(1); }
+.popup video { width: 100%; display: block; border-radius: 5px; }
+.close-btn { position: absolute; top: -40px; right: 0; color: white; font-size: 2.5rem; cursor: pointer; font-weight: bold; }
+
+/* ================== FOYDALI SAYTLAR ================== */
+.sites-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
+.site-card { background-color: white; padding: 30px; border-radius: var(--border-radius); text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; border-bottom: 4px solid transparent; }
+.site-card:hover { transform: translateY(-8px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); border-bottom-color: var(--secondary-color); }
+.card-icon { font-size: 2.5rem; color: var(--primary-color); margin-bottom: 15px; }
+.site-card h3 { font-family: var(--header-font); color: var(--text-dark); margin-bottom: 10px; }
+.site-card p { font-size: 0.9rem; color: #666; }
+
+/* ================== MEN HAQIMDA & FOOTER ... (qolgan stillar avvalgidek) ================== */
+.about-me-container { display: flex; align-items: center; justify-content: center; gap: 50px; max-width: 900px; margin: 0 auto; text-align: left; }
+.about-me-img img { width: 250px; height: 250px; object-fit: cover; border-radius: 50%; border: 5px solid var(--secondary-color); box-shadow: var(--shadow);}
+.about-me-text h3 { font-family: var(--header-font); font-size: 2rem; color: var(--primary-color); }
+.about-me-text p { margin: 15px 0; }
+.about-me-contacts a { display: inline-block; margin-top: 15px; margin-right: 20px; color: var(--text-dark); font-weight: 500; transition: color 0.3s ease; }
+.about-me-contacts a:hover { color: var(--primary-color); }
+.about-me-contacts i { margin-right: 8px; color: var(--secondary-color); }
+
+#footer { background-color: #2c3e50; color: var(--text-light); padding: 60px 5% 20px; }
+.footer-container { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+.footer-about h4, .footer-links h4, .footer-social h4 { font-family: var(--header-font); margin-bottom: 15px; font-size: 1.2rem; position: relative; }
+.footer-about h4::after, .footer-links h4::after, .footer-social h4::after { content: ''; position: absolute; width: 40px; height: 2px; background-color: var(--secondary-color); bottom: -5px; left: 0; }
+.footer-links ul li { margin-bottom: 10px; }
+.footer-links ul li a:hover { color: white; }
+.footer-social a { color: white; font-size: 1.5rem; margin-right: 15px; transition: color 0.3s ease; }
+.footer-social a:hover { color: var(--secondary-color); }
+.footer-bottom { text-align: center; border-top: 1px solid #44586d; padding-top: 20px; color: #ccc; }
+
+/* ================== SCROLL ANIMATION ================== */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease;
+}
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ================== RESPONSIVE DIZAYN ================== */
+@media (max-width: 992px) {
+    .word-finder-container { grid-template-columns: 1fr; }
+    .about-me-container { flex-direction: column; text-align: center; }
+    .footer-container { grid-template-columns: 1fr; text-align: center; }
+    .footer-about h4::after, .footer-links h4::after, .footer-social h4::after { left: 50%; transform: translateX(-50%); }
+}
+
+@media (max-width: 768px) {
+    .nav-links { position: fixed; right: 0; top: 65px; background-color: white; height: calc(100vh - 65px); width: 60%; flex-direction: column; align-items: center; justify-content: space-around; transform: translateX(100%); transition: transform 0.5s ease-in; box-shadow: -5px 0 15px rgba(0,0,0,0.1); }
+    .nav-links.nav-active { transform: translateX(0%); }
+    .burger { display: block; }
+    .toggle .line1 { transform: rotate(-45deg) translate(-5px, 6px); }
+    .toggle .line2 { opacity: 0; }
+    .toggle .line3 { transform: rotate(45deg) translate(-5px, -6px); }
+    .translit-container { flex-direction: column; }
+    .translit-controls { flex-direction: row; justify-content: center; margin: 10px 0; }
+    .translit-controls button:first-child { transform: rotate(90deg); }
+    .translit-controls button:last-child { transform: rotate(90deg); }
+    .asosiy-content h1 { font-size: 2.5rem; }
+    .section-container { padding: 80px 5%; }
+    .section-title {font-size: 2.2rem;}
+}
+.atamalar{
+  color: rgb(251, 127, 127);
+}
+
+
+/* ================== VIDEO POPUP UCHUN QO'SHIMCHA STILLAR ================== */
+
+/* Spinner va iframe uchun konteyner */
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #000;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+/* Spinner animatsiyasi */
+.spinner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 50px;
+    height: 50px;
+    margin: -25px 0 0 -25px; /* O'rtaga keltirish */
+    border: 5px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    z-index: 1;
+    display: none; /* Boshida ko'rinmaydi */
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* iframe pleyerini boshida yashirib turish */
+#youtube-player {
+    width: 100%;
+    height: 100%;
+    border: none;
+    visibility: hidden; /* JavaScript orqali ko'rinadigan qilinadi */
+}
+
+/* Navigatsiya (oldingi/keyingi) tugmalari */
+.popup-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.4);
+    color: white;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 15px 12px;
+    z-index: 2001; /* popup'dan yuqorida turishi uchun */
+    transition: background-color 0.3s;
+    opacity: 0.7;
+}
+.popup-nav:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+    opacity: 1;
+}
+.prev-btn {
+    left: 0;
+    border-radius: 0 8px 8px 0;
+}
+.next-btn {
+    right: 0;
+    border-radius: 8px 0 0 8px;
+}
+
+/* Mobil qurilmalar uchun navigatsiya tugmalarini kichraytirish */
+@media (max-width: 768px) {
+    .popup-nav {
+        font-size: 16px;
+        padding: 12px 8px;
+    }
+    .close-btn {
+        top: -35px;
+        right: 5px;
+        font-size: 2rem;
+    }
+}

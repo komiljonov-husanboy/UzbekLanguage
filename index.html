@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O‘zbek Tili</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header id="bosh-sahifa">
+        <nav id="navbar">
+            <a href="#asosiy" class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Flag_of_Uzbekistan.svg" alt="O'zbekiston Bayrog'i">
+                <span>O'zbek Tili</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#bosh-sahifa">Bosh sahifa</a></li>
+                <li><a href="#muqobil-soz">Muqobil So'z</a></li>
+                <li><a href="#translit">Kirill-Lotin</a></li>
+                <li><a href="#uzbekworld">Dunyo O'zbeklari</a></li>
+                <li><a href="#foydali-saytlar">Manbalar</a></li>
+                <li><a href="#men-haqimda">Muallif</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div><div class="line2"></div><div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="asosiy">
+            <div class="asosiy-content">
+                <h1 class="reveal">Ona Tilimiz — Millatning Ko'zgusi</h1>
+                <p class="reveal" data-reveal-delay="0.3s">Tilimizning sofligi va boyligini asrash — har birimizning burchimizdir.</p>
+                <a href="#muqobil-soz" class="main-btn reveal" data-reveal-delay="0.5s">Loyiha Bilan Tanishing</a>
+            </div>
+        </section>
+
+        <section id="muqobil-soz" class="section-container">
+            <h2 class="section-title reveal">Muqobil So'z Topuvchi</h2>
+            <p class="section-subtitle reveal">Chet tilidan kirib kelgan so'zlarning o'zbekcha muqobillarini toping.</p>
+            <div class="word-finder-container reveal">
+                <div class="word-finder-main">
+                    <div class="input-group">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="inputWord" placeholder="So'z kiriting (masalan, 'televizor')...">
+                        <button id="checkWordBtn">Topish</button>
+                    </div>
+                    <div id="wordResult" class="result-box">
+                        <p class="placeholder">Natija shu yerda ko'rsatiladi.</p>
+                    </div>
+                </div>
+                <div class="word-finder-history">
+                    <h3><i class="fa-solid fa-clock-rotate-left"></i> Qidiruv Tarixi</h3>
+                    <ul id="historyList">
+                        <li class="no-history">Tarix hozircha bo'sh.</li>
+                    </ul>
+                    <button id="clearHistoryBtn"><i class="fa-solid fa-trash"></i> Tarixni Tozalash</button>
+                </div>
+                <p class="atamalar">(Ushbu atamalar
+Vazirlar Mahkamasi huzuridagi Atamalar komissiyasi majlisining 2025-yil 30-iyuldagi 62-son bayoniga binoan oʻzbek tili qoida va meʼyorlari asosida shakllantirilgan hamda rasmiy muomalaga kiritiladigan yangi soʻz va atamalar roʻyxati orqali va su'niy intelk yordamida shakllantirildi.)</p>
+            </div>
+        </section>
+        
+        <section id="translit" class="section-container">
+            <h2 class="section-title reveal">Kirill-Lotin Konverteri</h2>
+            <p class="section-subtitle reveal">O'zbekcha matnlarni kirill va lotin alifbolari o'rtasida xatosiz o'giring.</p>
+            <div class="translit-container reveal">
+                <div class="translit-box">
+                    <div class="box-header">
+                        <h3>Kirill (Кирилл)</h3>
+                        <button class="copy-btn" data-target="kirillInput"><i class="fa-regular fa-copy"></i> Nusxalash</button>
+                    </div>
+                    <textarea id="kirillInput" placeholder="Бу ерга кириллча матн киритинг..."></textarea>
+                </div>
+                <div class="translit-controls">
+                    <button id="toLatinBtn" title="Lotinga o'girish"><i class="fa-solid fa-arrow-right-long"></i></button>
+                    <button id="toCyrillicBtn" title="Kirillga o'girish"><i class="fa-solid fa-arrow-left-long"></i></button>
+                </div>
+                <div class="translit-box">
+                     <div class="box-header">
+                        <h3>Lotin (Lotin)</h3>
+                        <button class="copy-btn" data-target="lotinInput"><i class="fa-regular fa-copy"></i> Nusxalash</button>
+                    </div>
+                    <textarea id="lotinInput" placeholder="Bu yerga lotincha matn kiriting..."></textarea>
+                </div>
+            </div>
+        </section>
+        
+        <section id="uzbekworld" class="section-container">
+    <h2 class="section-title reveal">Dunyo O‘zbeklari</h2>
+    <p class="section-subtitle reveal">O‘zbek tilini chet elliklar bilan birga kashf eting.</p>
+    <div class="video-gallery">
+        <div class="video-card reveal" data-youtube-id="95FeRJl6QtA?si=hrFcM4pz_hGzgfUg">
+            <img src="https://img.youtube.com/vi/95FeRJl6QtA?si=hrFcM4pz_hGzgfUg/hqdefault.jpg" alt="Video thumbnail" class="video-thumbnail">
+            <div class="play-icon"><i class="fas fa-play"></i></div>
+            <h3>Amerikalik yigit o'zbek tilida</h3>
+        </div>
+        <div class="video-card reveal" data-youtube-id="WV-fod_DWnU">
+            <img src="https://img.youtube.com/vi/WV-fod_DWnU/hqdefault.jpg" alt="Video thumbnail" class="video-thumbnail">
+            <div class="play-icon"><i class="fas fa-play"></i></div>
+            <h3>Amerikalik qizdan o'zbek tili darsi</h3>
+        </div>
+        <div class="video-card reveal" data-youtube-id="7DBqaqxJjzs">
+            <img src="https://img.youtube.com/vi/7DBqaqxJjzs/hqdefault.jpg" alt="Video thumbnail" class="video-thumbnail">
+            <div class="play-icon"><i class="fas fa-play"></i></div>
+            <h3>Yaponiyalik qizdan o'zbekcha qo'shiq</h3>
+        </div>
+        <div class="video-card reveal" data-youtube-id="q0GlFdRutRE">
+            <img src="https://img.youtube.com/vi/q0GlFdRutRE/hqdefault.jpg" alt="Video thumbnail" class="video-thumbnail">
+            <div class="play-icon"><i class="fas fa-play"></i></div>
+            <h3>Amerikalik o'qituvchi o'zbek tilida gapirdi</h3>
+        </div>
+        <div class="video-card reveal" data-youtube-id="tGZmnbkrvr4">
+            <img src="https://img.youtube.com/vi/tGZmnbkrvr4/hqdefault.jpg" alt="Video thumbnail" class="video-thumbnail">
+            <div class="play-icon"><i class="fas fa-play"></i></div>
+            <h3>Janubiy Koreyalik qiz bayram bilan tabrikladi</h3>
+        </div>
+        <div class="video-card reveal" data-youtube-id="x_q5HlSlC-U">
+            <img src="https://img.youtube.com/vi/x_q5HlSlC-U/hqdefault.jpg" alt="Video thumbnail" class="video-thumbnail">
+            <div class="play-icon"><i class="fas fa-play"></i></div>
+            <h3>BMT a'zosi o'zbek tilida she'r aytdi</h3>
+        </div>
+    </div>
+</section>
+
+<div id="video-popup" class="popup">
+    <div class="popup-content">
+        <span class="close-btn">&times;</span>
+        
+        <button class="popup-nav prev-btn"><i class="fas fa-chevron-left"></i></button>
+        <button class="popup-nav next-btn"><i class="fas fa-chevron-right"></i></button>
+
+        <div class="video-container">
+            <div class="spinner"></div>
+            <iframe id="youtube-player" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+</div>
+
+        <div id="video-popup" class="popup">
+            <div class="popup-content">
+                <span class="close-btn">&times;</span>
+                <video src="" controls autoplay></video>
+            </div>
+        </div>
+        
+        <section id="foydali-saytlar" class="section-container">
+            <h2 class="section-title reveal">Foydali Manbalar</h2>
+            <p class="section-subtitle reveal">O'zbek tilini o'rganish va tadqiq qilish uchun eng yaxshi onlayn platformalar.</p>
+            <div class="sites-grid">
+                <a href="http://ziyouz.uz/" target="_blank" class="site-card reveal">
+                    <div class="card-icon"><i class="fas fa-book-open"></i></div>
+                    <h3>Ziyo.uz</h3>
+                    <p>O'zbek adabiyoti, tarixi va ma'rifatiga oid ulkan onlayn kutubxona.</p>
+                </a>
+                <a href="https://savodxon.uz/" target="_blank" class="site-card reveal">
+                    <div class="card-icon"><i class="fas fa-spell-check"></i></div>
+                    <h3>Savodxon.uz</h3>
+                    <p>Lotin yozuviga asoslangan oʻzbek adabiy tilidagi imloviy xatolarni tekshiruvchi platforma.</p>
+                </a>
+                <a href="https://milliytil.uz/" target="_blank" class="site-card reveal">
+                    <div class="card-icon"><i class="fas fa-landmark"></i></div>
+                    <h3>Milliytil.uz</h3>
+                    <p>O'zbek tili gramatikasini o'rganish uchun platforma.</p>
+                </a>
+                <a href="https://sinonim.uz/" target="_blank" class="site-card reveal">
+                    <div class="card-icon"><i class="fas fa-language"></i></div>
+                    <h3>Sinonim.uz</h3>
+                    <p>O‘zbek tilining onlayn lug‘ati. So‘zlarning izohi, sinonim va antonimlari.</p>
+                </a>
+            </div>
+        </section>
+
+        <section id="men-haqimda" class="section-container">
+            <h2 class="section-title reveal">Loyiha Muallifi</h2>
+            <div class="about-me-container reveal">
+                <div class="about-me-img">
+                    <img src="./image/my_photo.jfif" alt="Muallif rasmi">
+                </div>
+                <div class="about-me-text">
+                    <h3>Salom, men Komiljonov Xusanboy</h3>
+                    <p> Men hozirda Frontend dasturlashni o'rganyapman <br> o'zbek tilining ashaddiy ixlosmandiman va ushbu tilning raqamli olamdagi o'rnini mustahkamlashga o'z hissamni qo'shishni, hamda men Kelajakda O'zbek tilini dunyo tili darajasiga chiqarishni maqsad qilganman. Ushbu sayt — ona tilimizga bo'lgan cheksiz hurmatim va mehrimning kichik bir ifodasidir.
+                      
+                    </p>
+                    <div class="about-me-contacts">
+                        <a href="https://t.me/Develooper04" target="_blank"><i class="fab fa-telegram"></i> Telegram</a>
+                        <a href="tel:+998773002659"><i class="fas fa-phone"></i> +998 (77)300-26-59</a>
+                    </div>
+                </div>
+            </div>
+             <div class="card">
+        <div class="quote-text">
+                 </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <h4>O'zbek Tili</h4>
+               <p><strong>Bu loyiha — faqatgina texnologiya mahsuli emas.</strong> U sun'iy intellektning aql-zakovati va kodning nozik san'ati uyg'unligining namunasidir.</p>
+            <p>Bu qadam — shunchaki yangi bir veb-sayt yaratish emas. Bu, qadimiy va boy o'zbek tilimizni raqamli olamga olib kirish, uni butun dunyoga tanitish yo'lidagi ilk va jasur yurishimizdir.</p>
+            <p class="final-sentence">Bu ish o'zbek tilini raqamlashtirish va O'zbekistonni dunyoga tanitish yo'lidagi ezgu niyatlarimizning amaliy ifodasidir.</p>
+          <p class="atamalar">(sayt html, css , Javascript tillari yordamida qilindi)</p>
+            </div>
+            <div class="footer-links">
+                <h4>Tezkor Havolalar</h4>
+                <ul>
+                    <li><a href="#muqobil-soz">Muqobil So'z</a></li>
+                    <li><a href="#translit">Kirill-Lotin</a></li>
+                    <li><a href="#uzbekworld">Dunyo O'zbeklari</a></li>
+                    <li><a href="#foydali-saytlar">Manbalar</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Ijtimoiy Tarmoqlar</h4>
+                <a href="https://t.me/Develooper04"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> | Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

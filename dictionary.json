@@ -1,0 +1,846 @@
+{
+    "televizor": {
+        "uzbek": "oynai jahon",
+        "info": "Televizor so‘zi yunoncha 'tele' (uzoq) va 'vision' (ko‘rish) so‘zlaridan olingan. O‘zbek tilida uning sof muqobili 'oynai jahon' bo‘lib, 'jahon ko‘zgusi' ma’nosini anglatadi. Rus tilidan kirgan."
+    },
+    "telefon": {
+        "uzbek": "suyg‘on",
+        "info": "Telefon so‘zi yunoncha 'tele' (uzoq) va 'phone' (ovoz) so‘zlaridan kelib chiqqan. O‘zbek tilida 'suyg‘on' so‘zi qadimiy muqobil sifatida ishlatiladi, lekin 'telefon' ko‘proq qo‘llaniladi. Rus tilidan kirgan."
+    },
+    "kompyuter": {
+        "uzbek": "hisobmashina",
+        "info": "Kompyuter so‘zi inglizcha 'compute' (hisoblash) so‘zidan olingan. O‘zbek tilida 'hisobmashina' so‘zi to‘liq muqobil sifatida ishlatiladi. Rus tilidan o‘zbekchaga o‘tgan."
+    },
+    "avans": {
+        "uzbek": "bo‘nak",
+        "info": "Avans so‘zi fransuzcha 'avance' (oldinga yurish) dan kelib chiqqan. O‘zbek tilida 'bo‘nak' so‘zi oldindan to‘lov ma’nosida ishlatiladi. Rus tilidan o‘zlashtirilgan."
+    },
+    "avtopilot": {
+        "uzbek": "avtoboshqaruv",
+        "info": "Avtopilot so‘zi yunoncha 'auto' (o‘zi) va fransuzcha 'pilote' (boshqaruvchi) dan olingan. O‘zbek tilida 'avtoboshqaruv' avtomatik boshqaruv ma’nosida ishlatiladi."
+    },
+    "aysberg": {
+        "uzbek": "muztog‘",
+        "info": "Aysberg so‘zi nemischa 'Eisberg' (muz tog‘i) dan olingan. O‘zbek tilida 'muztog‘' so‘zi muzdan iborat katta bo‘laklarni anglatadi."
+    },
+    "bodikamera": {
+        "uzbek": "yonkamera",
+        "info": "Bodikamera so‘zi inglizcha 'body camera' dan kelib chiqqan. O‘zbek tilida 'yonkamera' (tanada olib yuriladigan kamera) sifatida ishlatiladi."
+    },
+    "brizgovik": {
+        "uzbek": "loyto‘skich",
+        "info": "Brizgovik so‘zi ruscha 'brizgovik' (loy sakragich) dan o‘zbek tiliga kirgan. Sof muqobili 'loyto‘skich' loydan himoya qiluvchi ma’nosida."
+    },
+    "vnedorojnik": {
+        "uzbek": "yo‘ltanlamas",
+        "info": "Vnedorojnik so‘zi ruscha 'vnedorozhnik' (yo‘lsiz yuruvchi) dan kelgan. O‘zbek tilida 'yo‘ltanlamas' sifatida ishlatiladi."
+    },
+    "diskussiya": {
+        "uzbek": "bahs, munozara",
+        "info": "Diskussiya so‘zi lotincha 'discussio' (muhokama) dan olingan. O‘zbek tilida 'bahs' yoki 'munozara' muqobil sifatida ishlatiladi."
+    },
+    "dostavka": {
+        "uzbek": "yetkazish",
+        "info": "Dostavka so‘zi ruscha 'dostavka' (yetkazib berish) dan kirgan. O‘zbek tilida 'yetkazish' so‘zi ishlatiladi."
+    },
+    "zona": {
+        "uzbek": "hudud",
+        "info": "Zona so‘zi yunoncha 'zone' (belgilangan joy) dan kelib chiqqan. O‘zbek tilida 'hudud' muqobil sifatida ishlatiladi."
+    },
+    "karving": {
+        "uzbek": "o‘ymabezak",
+        "info": "Karving so‘zi inglizcha 'carving' (o‘yma san’ati) dan kelgan. O‘zbek tilida 'o‘ymabezak' o‘yma bezak ma’nosida ishlatiladi."
+    },
+    "konfidensial": {
+        "uzbek": "maxfiy",
+        "info": "Konfidensial so‘zi lotincha 'confidentia' (maxfiylik) dan olingan. O‘zbek tilida 'maxfiy' so‘zi ishlatiladi."
+    },
+    "klaster": {
+        "uzbek": "klaster",
+        "info": "Klaster so‘zi inglizcha 'cluster' (guruh, to‘plam) dan kirgan. O‘zbek tilida o‘z shaklida ishlatiladi."
+    },
+    "kovorking": {
+        "uzbek": "ish markazi",
+        "info": "Kovorking so‘zi inglizcha 'coworking' (birgalikda ishlash) dan kelgan. O‘zbek tilida 'ish markazi' muqobil sifatida ishlatiladi."
+    },
+    "kolovorot": {
+        "uzbek": "qo‘lparma",
+        "info": "Kolovorot so‘zi ruscha 'kolovrat' (aylanma burg‘u) dan kirgan. O‘zbek tilida 'qo‘lparma' so‘zi ishlatiladi."
+    },
+    "koridor": {
+        "uzbek": "yo‘lak",
+        "info": "Koridor so‘zi italyancha 'corridoio' (o‘tish joyi) dan kelgan. O‘zbek tilida 'yo‘lak' muqobil sifatida ishlatiladi."
+    },
+    "kotlovan": {
+        "uzbek": "xandaq",
+        "info": "Kotlovan so‘zi ruscha 'kotlovan' (chuqur joy) dan kirgan. O‘zbek tilida 'xandaq' so‘zi ishlatiladi."
+    },
+    "lebyodka": {
+        "uzbek": "chig‘ir",
+        "info": "Lebyodka so‘zi ruscha 'lebyodka' (ko‘taruvchi mexanizm) dan kelgan. O‘zbek tilida 'chig‘ir' muqobil sifatida ishlatiladi."
+    },
+    "lider": {
+        "uzbek": "yo‘lboshchi, yetakchi",
+        "info": "Lider so‘zi inglizcha 'leader' (rahbar) dan kelgan. O‘zbek tilida 'yo‘lboshchi' yoki 'yetakchi' ishlatiladi."
+    },
+    "link": {
+        "uzbek": "havola",
+        "info": "Link so‘zi inglizcha 'link' (bog‘lam) dan kirgan. O‘zbek tilida 'havola' so‘zi ishlatiladi."
+    },
+    "markirovka": {
+        "uzbek": "tamg‘alash",
+        "info": "Markirovka so‘zi nemischa 'markierung' (belgilash) dan kelgan. O‘zbek tilida 'tamg‘alash' so‘zi ishlatiladi."
+    },
+    "marshrut": {
+        "uzbek": "yo‘nalish",
+        "info": "Marshrut so‘zi fransuzcha 'marche-route' (yo‘l yo‘nalishi) dan kelgan. O‘zbek tilida 'yo‘nalish' ishlatiladi."
+    },
+    "master klass": {
+        "uzbek": "mahorat darsi",
+        "info": "Master klass so‘zi inglizcha 'master class' (mutaxassis darsi) dan kirgan. O‘zbek tilida 'mahorat darsi' ishlatiladi."
+    },
+    "motivatsiya": {
+        "uzbek": "ruhlantirish, rag‘bat",
+        "info": "Motivatsiya so‘zi lotincha 'motivatio' (harakatga undash) dan kelgan. O‘zbek tilida 'ruhlantirish' yoki 'rag‘bat' ishlatiladi."
+    },
+    "navigator": {
+        "uzbek": "yo‘llagich",
+        "info": "Navigator so‘zi lotincha 'navigator' (yo‘l ko‘rsatuvchi) dan kelgan. O‘zbek tilida 'yo‘llagich' ishlatiladi."
+    },
+    "najdak": {
+        "uzbek": "qumqog‘oz",
+        "info": "Najdak so‘zi ruscha 'nashdak' (silliqlash qog‘ozi) dan kirgan. O‘zbek tilida 'qumqog‘oz' ishlatiladi."
+    },
+    "oprava": {
+        "uzbek": "gardish",
+        "info": "Oprava so‘zi ruscha 'oprava' (ramka) dan kelgan. O‘zbek tilida 'gardish' (ko‘zoynak ramkasi) ishlatiladi."
+    },
+    "otvyortka": {
+        "uzbek": "buragich",
+        "info": "Otvyortka so‘zi ruscha 'otvyortka' (burg‘u asbob) dan kirgan. O‘zbek tilida 'buragich' ishlatiladi."
+    },
+    "parol": {
+        "uzbek": "o‘ron",
+        "info": "Parol so‘zi fransuzcha 'parole' (so‘z, kalit) dan kelgan. O‘zbek tilida 'o‘ron' ishlatiladi."
+    },
+    "pereplyot": {
+        "uzbek": "muqovalash",
+        "info": "Pereplyot so‘zi ruscha 'pereplyot' (kitob muqovasi) dan kirgan. O‘zbek tilida 'muqovalash' ishlatiladi."
+    },
+    "polik": {
+        "uzbek": "to‘shama",
+        "info": "Polik so‘zi ruscha 'polik' (pol qoplamasi) dan kirgan. O‘zbek tilida 'to‘shama' ishlatiladi."
+    },
+    "portfolio": {
+        "uzbek": "yig‘majild",
+        "info": "Portfolio so‘zi italyancha 'portafoglio' va lotincha (jild) dan kelgan. O‘zbek tilida 'yig‘majild' ishlatiladi."
+    },
+    "progressiv": {
+        "uzbek": "ilg‘or",
+        "info": "Progressiv so‘zi lotincha 'progressus' (oldinga harakat) dan kelgan. O‘zbek tilida 'ilg‘or' ishlatiladi."
+    },
+    "rastushevka": {
+        "uzbek": "qoshpardoz",
+        "info": "Rastushevka so‘zi ruscha 'rastushevka' (silliqlash pardoz) dan kirgan. O‘zbek tilida 'qoshpardoz' ishlatiladi."
+    },
+    "svetofor": {
+        "uzbek": "yo‘lchiroq",
+        "info": "Svetofor so‘zi ruscha 'svetofor' va yunoncha 'phoros' (yorug‘lik) dan kelgan. O‘zbek tilida 'yo‘lchiroq' ishlatiladi."
+    },
+    "sillabus": {
+        "uzbek": "ishchi dastur",
+        "info": "Sillabus so‘zi lotincha 'syllabus' (dastur) dan kelgan. O‘zbek tilida 'ishchi dastur' ishlatiladi."
+    },
+    "smart": {
+        "uzbek": "aqlli",
+        "info": "Smart so‘zi inglizcha 'smart' (aqlli, tezkor) dan kelgan. O‘zbek tilida 'aqlli' ishlatiladi."
+    },
+    "chellenj": {
+        "uzbek": "chorlov",
+        "info": "Chellenj so‘zi inglizcha 'challenge' (vazifa, sinov) dan kelgan. O‘zbek tilida 'chorlov' ishlatiladi."
+    },
+    "shurup": {
+        "uzbek": "buramamix",
+        "info": "Shurup so‘zi nemischa 'schraube' (vint) dan kelgan. O‘zbek tilida 'buramamix' ishlatiladi."
+    },
+    "it park": {
+        "uzbek": "at parki",
+        "info": "IT park so‘zi inglizcha 'Information Technology Park' dan kelgan. O‘zbek tilida 'AT parki' ishlatiladi."
+    },
+    "it texnologiyalari": {
+        "uzbek": "axborot texnologiyalari",
+        "info": "IT texnologiyalari inglizcha 'Information Technology' dan kelgan. O‘zbek tilida 'axborot texnologiyalari' ishlatiladi."
+    },
+    "broker": {
+        "uzbek": "vositchi",
+        "info": "Broker so‘zi inglizcha 'broker' (vositachi) dan kelgan. O‘zbek tilida 'vositchi' ishlatiladi."
+    },
+    "diler": {
+        "uzbek": "savdo vakili",
+        "info": "Diler so‘zi inglizcha 'dealer' (sotuvchi) dan kelgan. O‘zbek tilida 'savdo vakili' ishlatiladi."
+    },
+    "lizing": {
+        "uzbek": "ijara",
+        "info": "Lizing so‘zi inglizcha 'leasing' (uzun muddatli ijara) dan kelgan. O‘zbek tilida 'ijara' ishlatiladi."
+    },
+    "menedjer": {
+        "uzbek": "rahbar",
+        "info": "Menedjer so‘zi inglizcha 'manager' (boshqaruvchi) dan kelgan. O‘zbek tilida 'rahbar' ishlatiladi."
+    },
+    "menedjment": {
+        "uzbek": "boshqaruv",
+        "info": "Menedjment so‘zi inglizcha 'management' (boshqarish) dan kelgan. O‘zbek tilida 'boshqaruv' ishlatiladi."
+    },
+    "monitoring": {
+        "uzbek": "kuzatuv",
+        "info": "Monitoring so‘zi inglizcha 'monitoring' (nazorat) dan kelgan. O‘zbek tilida 'kuzatuv' ishlatiladi."
+    },
+    "printer": {
+        "uzbek": "chopqich",
+        "info": "Printer so‘zi inglizcha 'printer' (bosma qurilma) dan kelgan. O‘zbek tilida 'chopqich' ishlatiladi."
+    },
+    "fayl": {
+        "uzbek": "hujjat",
+        "info": "Fayl so‘zi inglizcha 'file' (hujjat, jild) dan kelgan. O‘zbek tilida 'hujjat' ishlatiladi."
+    },
+    "skaner": {
+        "uzbek": "ko‘chirgich",
+        "info": "Skaner so‘zi inglizcha 'scanner' (nusxa ko‘chiruvchi) dan kelgan. O‘zbek tilida 'ko‘chirgich' ishlatiladi."
+    },
+    "sayt": {
+        "uzbek": "vebsahifa",
+        "info": "Sayt so‘zi inglizcha 'site' (veb maydon) dan kelgan. O‘zbek tilida 'vebsahifa' ishlatiladi."
+    },
+    "tender": {
+        "uzbek": "tanlov savdosi",
+        "info": "Tender so‘zi inglizcha 'tender' (tanlov) dan kelgan. O‘zbek tilida 'tanlov savdosi' ishlatiladi."
+    },
+    "impichment": {
+        "uzbek": "lavozimdan chetlatish",
+        "info": "Impichment so‘zi inglizcha 'impeachment' (ayblash) dan kelgan. O‘zbek tilida 'lavozimdan chetlatish' ishlatiladi."
+    },
+    "holding": {
+        "uzbek": "kompaniya uyushmasi",
+        "info": "Holding so‘zi inglizcha 'holding' (bosh kompaniya) dan kelgan. O‘zbek tilida 'kompaniya uyushmasi' ishlatiladi."
+    },
+    "konsalting": {
+        "uzbek": "maslahat xizmati",
+        "info": "Konsalting so‘zi inglizcha 'consulting' (maslahat berish) dan kelgan. O‘zbek tilida 'maslahat xizmati' ishlatiladi."
+    },
+    "kooperatsiya": {
+        "uzbek": "hamkorlik",
+        "info": "Kooperatsiya so‘zi lotincha 'cooperatio' (birgalikda ishlash) dan kelgan. O‘zbek tilida 'hamkorlik' ishlatiladi."
+    },
+    "kredit": {
+        "uzbek": "qarzdorlik",
+        "info": "Kredit so‘zi lotincha 'creditum' (qarz) dan kelgan. O‘zbek tilida 'qarzdorlik' ishlatiladi."
+    },
+    "debit": {
+        "uzbek": "hisobdan chiqarish",
+        "info": "Debit so‘zi lotincha 'debitum' (qarz, chiqim) dan kelgan. O‘zbek tilida 'hisobdan chiqarish' ishlatiladi."
+    },
+    "dekor": {
+        "uzbek": "bezak",
+        "info": "Dekor so‘zi fransuzcha 'décor' (bezash) dan kelgan. O‘zbek tilida 'bezak' ishlatiladi."
+    },
+    "dizayn": {
+        "uzbek": "bezash, loyihalash",
+        "info": "Dizayn so‘zi inglizcha 'design' (loyihalash) dan kelgan. O‘zbek tilida 'bezash' yoki 'loyihalash' ishlatiladi."
+    },
+    "stil": {
+        "uzbek": "usul",
+        "info": "Stil so‘zi inglizcha 'style' (uslub) dan kelgan. O‘zbek tilida 'usul' ishlatiladi."
+    },
+    "trening": {
+        "uzbek": "mashg‘ulot",
+        "info": "Trening so‘zi inglizcha 'training' (mashq) dan kelgan. O‘zbek tilida 'mashg‘ulot' ishlatiladi."
+    },
+    "brifing": {
+        "uzbek": "qisqa ma’lumot",
+        "info": "Brifing so‘zi inglizcha 'briefing' (qisqa ma’lumot berish) dan kelgan. O‘zbek tilida 'qisqa ma’lumot' ishlatiladi."
+    },
+    "seminar": {
+        "uzbek": "o‘quv mashg‘ulot",
+        "info": "Seminar so‘zi lotincha 'seminarium' (o‘quv yig‘ilish) dan kelgan. O‘zbek tilida 'o‘quv mashg‘ulot' ishlatiladi."
+    },
+    "lektsiya": {
+        "uzbek": "ma’ruza",
+        "info": "Lektsiya so‘zi lotincha 'lectio' (o‘qish, ta’lim) dan kelgan. O‘zbek tilida 'ma’ruza' ishlatiladi."
+    },
+    "kongress": {
+        "uzbek": "qurultoy",
+        "info": "Kongress so‘zi lotincha 'congressus' (yig‘ilish) dan kelgan. O‘zbek tilida 'qurultoy' ishlatiladi."
+    },
+    "forum": {
+        "uzbek": "majlis",
+        "info": "Forum so‘zi lotincha 'forum' (umumiy yig‘ilish) dan kelgan. O‘zbek tilida 'majlis' ishlatiladi."
+    },
+    "biznes": {
+        "uzbek": "tadbirkorlik",
+        "info": "Biznes so‘zi inglizcha 'business' (savdo, ish) dan kelgan. O‘zbek tilida 'tadbirkorlik' ishlatiladi."
+    },
+    "marketing": {
+        "uzbek": "bozor tadqiqi",
+        "info": "Marketing so‘zi inglizcha 'marketing' (bozor o‘rganish) dan kelgan. O‘zbek tilida 'bozor tadqiqi' ishlatiladi."
+    },
+    "reklama": {
+        "uzbek": "e’lon",
+        "info": "Reklama so‘zi lotincha 'reclamare' (e’lon qilish) dan kelgan. O‘zbek tilida 'e’lon' ishlatiladi."
+    },
+    "slogan": {
+        "uzbek": "shior",
+        "info": "Slogan so‘zi inglizcha 'slogan' (qisqa shior) dan kelgan. O‘zbek tilida 'shior' ishlatiladi."
+    },
+    "brend": {
+        "uzbek": "tovar nomi",
+        "info": "Brend so‘zi inglizcha 'brand' (tovar belgisi) dan kelgan. O‘zbek tilida 'tovar nomi' ishlatiladi."
+    },
+    "banner": {
+        "uzbek": "reklama matosi",
+        "info": "Banner so‘zi inglizcha 'banner' (reklama bayrog‘i) dan kelgan. O‘zbek tilida 'reklama matosi' ishlatiladi."
+    },
+    "poster": {
+        "uzbek": "plakat",
+        "info": "Poster so‘zi inglizcha 'poster' (e’lon plakat) dan kelgan. O‘zbek tilida 'plakat' ishlatiladi."
+    },
+    "pressa": {
+        "uzbek": "matbuot",
+        "info": "Pressa so‘zi fransuzcha 'presse' (nashriyot) dan kelgan. O‘zbek tilida 'matbuot' ishlatiladi."
+    },
+    "media": {
+        "uzbek": "axborot vositalari",
+        "info": "Media so‘zi lotincha 'media' (vositalar) dan kelgan. O‘zbek tilida 'axborot vositalari' ishlatiladi."
+    },
+    "jurnal": {
+        "uzbek": "davriy nashr",
+        "info": "Jurnal so‘zi fransuzcha 'journal' (kundalik nashr) dan kelgan. O‘zbek tilida 'davriy nashr' ishlatiladi."
+    },
+    "gazeta": {
+        "uzbek": "nashr qog‘ozi",
+        "info": "Gazeta so‘zi italyancha 'gazzetta' (axborot qog‘ozi) dan kelgan. O‘zbek tilida 'nashr qog‘ozi' ishlatiladi."
+    },
+    "telegram": {
+        "uzbek": "tezkor xabar",
+        "info": "Telegram so‘zi inglizcha 'telegram' (tez xabar) dan kelgan. O‘zbek tilida 'tezkor xabar' ishlatiladi."
+    },
+    "chat": {
+        "uzbek": "suhbat",
+        "info": "Chat so‘zi inglizcha 'chat' (suhbatlashish) dan kelgan. O‘zbek tilida 'suhbat' ishlatiladi."
+    },
+    "blog": {
+        "uzbek": "kundalik",
+        "info": "Blog so‘zi inglizcha 'blog' (veb-kundalik) dan kelgan. O‘zbek tilida 'kundalik' ishlatiladi."
+    },
+    "vlog": {
+        "uzbek": "video kundalik",
+        "info": "Vlog so‘zi inglizcha 'vlog' (video blog) dan kelgan. O‘zbek tilida 'video kundalik' ishlatiladi."
+    },
+    "kontent": {
+        "uzbek": "mazmun",
+        "info": "Kontent so‘zi inglizcha 'content' (mazmun) dan kelgan. O‘zbek tilida 'mazmun' ishlatiladi."
+    },
+    "like": {
+        "uzbek": "ma’qul",
+        "info": "Like so‘zi inglizcha 'like' (yoqtirish) dan kelgan. O‘zbek tilida 'ma’qul' ishlatiladi."
+    },
+    "laptop": {
+        "uzbek": "noutbuk",
+        "info": "Laptop so‘zi inglizcha 'laptop' (ko‘chma kompyuter) dan kelgan. O‘zbek tilida 'noutbuk' ishlatiladi."
+    },
+    "mobil": {
+        "uzbek": "ko‘chma",
+        "info": "Mobil so‘zi inglizcha 'mobile' (ko‘chma) dan kelgan. O‘zbek tilida 'ko‘chma' ishlatiladi."
+    },
+    "sms": {
+        "uzbek": "qisqa xabar",
+        "info": "SMS so‘zi inglizcha 'Short Message Service' dan kelgan. O‘zbek tilida 'qisqa xabar' ishlatiladi."
+    },
+    "email": {
+        "uzbek": "elektron pochta",
+        "info": "Email so‘zi inglizcha 'electronic mail' dan kelgan. O‘zbek tilida 'elektron pochta' ishlatiladi."
+    },
+    "onlayn": {
+        "uzbek": "internet orqali",
+        "info": "Onlayn so‘zi inglizcha 'online' (tarmoqda) dan kelgan. O‘zbek tilida 'internet orqali' ishlatiladi."
+    },
+    "oflayn": {
+        "uzbek": "internetdan tashqari",
+        "info": "Oflayn so‘zi inglizcha 'offline' (tarmoqsiz) dan kelgan. O‘zbek tilida 'internetdan tashqari' ishlatiladi."
+    },
+    "server": {
+        "uzbek": "xizmatchi kompyuter",
+        "info": "Server so‘zi inglizcha 'server' (xizmat ko‘rsatuvchi) dan kelgan. O‘zbek tilida 'xizmatchi kompyuter' ishlatiladi."
+    },
+    "baza": {
+        "uzbek": "asos",
+        "info": "Baza so‘zi lotincha 'basis' (asos) dan kelgan. O‘zbek tilida 'asos' ishlatiladi."
+    },
+    "programma": {
+        "uzbek": "dastur",
+        "info": "Programma so‘zi ruscha va lotincha 'programme' (reja) dan kelgan. O‘zbek tilida 'dastur' ishlatiladi."
+    },
+    "kod": {
+        "uzbek": "shifr",
+        "info": "Kod so‘zi lotincha 'codex' (yozma qoida) dan kelgan. O‘zbek tilida 'shifr' ishlatiladi."
+    },
+    "algoritm": {
+        "uzbek": "hisoblash tartibi",
+        "info": "Algoritm so‘zi yunoncha 'algorithmos' (hisoblash usuli) dan kelgan. O‘zbek tilida 'hisoblash tartibi' ishlatiladi."
+    },
+    "analiz": {
+        "uzbek": "tahlil",
+        "info": "Analiz so‘zi yunoncha 'analysis' (parchalash) dan kelgan. O‘zbek tilida 'tahlil' ishlatiladi."
+    },
+    "sintez": {
+        "uzbek": "qo‘shish",
+        "info": "Sintez so‘zi yunoncha 'synthesis' (birlashma) dan kelgan. O‘zbek tilida 'qo‘shish' ishlatiladi."
+    },
+    "versiya": {
+        "uzbek": "talqin",
+        "info": "Versiya so‘zi lotincha 'versio' (burilish, talqin) dan kelgan. O‘zbek tilida 'talqin' ishlatiladi."
+    },
+    "variant": {
+        "uzbek": "muqobil",
+        "info": "Variant so‘zi lotincha 'varians' (farqlilik) dan kelgan. O‘zbek tilida 'muqobil' ishlatiladi."
+    },
+    "adapter": {
+        "uzbek": "moslagich",
+        "info": "Adapter so‘zi inglizcha 'adapter' (moslashtiruvchi) dan kelgan. O‘zbek tilida 'moslagich' ishlatiladi."
+    },
+    "antivirus": {
+        "uzbek": "virusga qarshi dastur",
+        "info": "Antivirus so‘zi inglizcha 'antivirus' (virusga qarshi) dan kelgan. O‘zbek tilida 'virusga qarshi dastur' ishlatiladi."
+    },
+    "arxiv": {
+        "uzbek": "hujjat ombori",
+        "info": "Arxiv so‘zi yunoncha 'arkheion' (hujjatlar joyi) dan kelgan. O‘zbek tilida 'hujjat ombori' ishlatiladi."
+    },
+    "aksiya": {
+        "uzbek": "qimmatli qog‘oz",
+        "info": "Aksiya so‘zi lotincha 'actio' (harakat, qog‘oz) dan kelgan. O‘zbek tilida 'qimmatli qog‘oz' ishlatiladi."
+    },
+    "aktsioner": {
+        "uzbek": "hissador",
+        "info": "Aktsioner so‘zi fransuzcha 'actionnaire' (hissa egasi) dan kelgan. O‘zbek tilida 'hissador' ishlatiladi."
+    },
+    "audit": {
+        "uzbek": "tekshiruv",
+        "info": "Audit so‘zi inglizcha 'audit' (hisob tekshiruvi) dan kelgan. O‘zbek tilida 'tekshiruv' ishlatiladi."
+    },
+    "avia": {
+        "uzbek": "havo transporti",
+        "info": "Avia so‘zi lotincha 'avis' (qush, havo) dan kelgan. O‘zbek tilida 'havo transporti' ishlatiladi."
+    },
+    "balkon": {
+        "uzbek": "ayvon",
+        "info": "Balkon so‘zi italyancha 'balcone' (tashqi maydon) dan kelgan. O‘zbek tilida 'ayvon' ishlatiladi."
+    },
+    "barter": {
+        "uzbek": "tovaro almashuv",
+        "info": "Barter so‘zi inglizcha 'barter' (ayirboshlash) dan kelgan. O‘zbek tilida 'tovaro almashuv' ishlatiladi."
+    },
+    "beton": {
+        "uzbek": "qotma qorishma",
+        "info": "Beton so‘zi fransuzcha 'béton' (qattiq qorishma) dan kelgan. O‘zbek tilida 'qotma qorishma' ishlatiladi."
+    },
+    "bloger": {
+        "uzbek": "kundalik yozuvchi",
+        "info": "Bloger so‘zi inglizcha 'blogger' (veb-kundalik yozuvchisi) dan kelgan. O‘zbek tilida 'kundalik yozuvchi' ishlatiladi."
+    },
+    "bonus": {
+        "uzbek": "qo‘shimcha mukofot",
+        "info": "Bonus so‘zi lotincha 'bonus' (yaxshi, mukofot) dan kelgan. O‘zbek tilida 'qo‘shimcha mukofot' ishlatiladi."
+    },
+    "botanik": {
+        "uzbek": "o‘simlikshunos",
+        "info": "Botanik so‘zi yunoncha 'botanikos' (o‘simliklar ilmi) dan kelgan. O‘zbek tilida 'o‘simlikshunos' ishlatiladi."
+    },
+    "butik": {
+        "uzbek": "kichik do‘kon",
+        "info": "Butik so‘zi fransuzcha 'boutique' (maxsus do‘kon) dan kelgan. O‘zbek tilida 'kichik do‘kon' ishlatiladi."
+    },
+    "defekt": {
+        "uzbek": "nuqson",
+        "info": "Defekt so‘zi lotincha 'defectus' (kamchilik) dan kelgan. O‘zbek tilida 'nuqson' ishlatiladi."
+    },
+    "detal": {
+        "uzbek": "qism",
+        "info": "Detal so‘zi lotincha 'detalium' (kichik qism) dan kelgan. O‘zbek tilida 'qism' ishlatiladi."
+    },
+    "diplom": {
+        "uzbek": "hujjat, guvohnoma",
+        "info": "Diplom so‘zi yunoncha 'diploma' (ikkiga buklangan hujjat) dan kelgan. O‘zbek tilida 'hujjat' yoki 'guvohnoma' ishlatiladi."
+    },
+    "disk": {
+        "uzbek": "doira, aylana",
+        "info": "Disk so‘zi yunoncha 'diskos' (yumaloq jismlar) dan kelgan. O‘zbek tilida 'doira' yoki 'aylana' ishlatiladi."
+    },
+    "doktor": {
+        "uzbek": "tabib, shifokor",
+        "info": "Doktor so‘zi lotincha 'doctor' (o‘qituvchi, shifokor) dan kelgan. O‘zbek tilida 'tabib' yoki 'shifokor' ishlatiladi."
+    },
+    "effekt": {
+        "uzbek": "natija, ta’sir",
+        "info": "Effekt so‘zi lotincha 'effectus' (natija) dan kelgan. O‘zbek tilida 'natija' yoki 'ta’sir' ishlatiladi."
+    },
+    "ekologiya": {
+        "uzbek": "atrof-muhitshunoslik",
+        "info": "Ekologiya so‘zi yunoncha 'oikos' (uy, muhit) va 'logos' (ilmi) dan kelgan. O‘zbek tilida 'atrof-muhitshunoslik' ishlatiladi."
+    },
+    "eksperiment": {
+        "uzbek": "tajriba",
+        "info": "Eksperiment so‘zi lotincha 'experimentum' (sinov) dan kelgan. O‘zbek tilida 'tajriba' ishlatiladi."
+    },
+    "eksport": {
+        "uzbek": "tashqi sotuv",
+        "info": "Eksport so‘zi lotincha 'exportare' (tashqariga olib chiqish) dan kelgan. O‘zbek tilida 'tashqi sotuv' ishlatiladi."
+    },
+    "import": {
+        "uzbek": "tashqi keltirish",
+        "info": "Import so‘zi lotincha 'importare' (ichkariga keltirish) dan kelgan. O‘zbek tilida 'tashqi keltirish' ishlatiladi."
+    },
+    "fabrika": {
+        "uzbek": "zavod",
+        "info": "Fabrika so‘zi lotincha 'fabrica' (ishlab chiqarish joyi) dan kelgan. O‘zbek tilida 'zavod' ishlatiladi."
+    },
+    "fabrikant": {
+        "uzbek": "ishlab chiqaruvchi",
+        "info": "Fabrikant so‘zi lotincha 'fabricans' (yaratuvchi) dan kelgan. O‘zbek tilida 'ishlab chiqaruvchi' ishlatiladi."
+    },
+    "faktor": {
+        "uzbek": "omil",
+        "info": "Faktor so‘zi lotincha 'factor' (sabab, omil) dan kelgan. O‘zbek tilida 'omil' ishlatiladi."
+    },
+    "formula": {
+        "uzbek": "ifoda",
+        "info": "Formula so‘zi lotincha 'formula' (shakl, qoida) dan kelgan. O‘zbek tilida 'ifoda' ishlatiladi."
+    },
+    "front": {
+        "uzbek": "old chiziq",
+        "info": "Front so‘zi fransuzcha 'front' (old qism) dan kelgan. O‘zbek tilida 'old chiziq' ishlatiladi."
+    },
+    "futbol": {
+        "uzbek": "to‘p oyini",
+        "info": "Futbol so‘zi inglizcha 'football' (oyoq to‘pi) dan kelgan. O‘zbek tilida 'to‘p oyini' ishlatiladi."
+    },
+    "gol": {
+        "uzbek": "urilgan to‘p",
+        "info": "Gol so‘zi inglizcha 'goal' (darvoza ichiga to‘p) dan kelgan. O‘zbek tilida 'urilgan to‘p' ishlatiladi."
+    },
+    "hacker": {
+        "uzbek": "dasturchi buzuvchi",
+        "info": "Hacker so‘zi inglizcha 'hacker' (tizim buzuvchi) dan kelgan. O‘zbek tilida 'dasturchi buzuvchi' ishlatiladi."
+    },
+    "hostel": {
+        "uzbek": "arzon mehmonxona",
+        "info": "Hostel so‘zi inglizcha 'hostel' (arzon turar joy) dan kelgan. O‘zbek tilida 'arzon mehmonxona' ishlatiladi."
+    },
+    "hotel": {
+        "uzbek": "mehmonxona",
+        "info": "Hotel so‘zi inglizcha 'hotel' (turar joy) dan kelgan. O‘zbek tilida 'mehmonxona' ishlatiladi."
+    },
+    "infrastruktura": {
+        "uzbek": "asosiy tizim",
+        "info": "Infrastruktura so‘zi lotincha 'infra' (pastda) va 'structura' (tuzilma) dan kelgan. O‘zbek tilida 'asosiy tizim' ishlatiladi."
+    },
+    "innovatsiya": {
+        "uzbek": "yangilik joriy etish",
+        "info": "Innovatsiya so‘zi lotincha 'innovatio' (yangilanish) dan kelgan. O‘zbek tilida 'yangilik joriy etish' ishlatiladi."
+    },
+    "investitsiya": {
+        "uzbek": "sarmoya",
+        "info": "Investitsiya so‘zi lotincha 'investire' (pul kiritish) dan kelgan. O‘zbek tilida 'sarmoya' ishlatiladi."
+    },
+    "jekpot": {
+        "uzbek": "katta yutuq",
+        "info": "Jekpot so‘zi inglizcha 'jackpot' (katta sovrin) dan kelgan. O‘zbek tilida 'katta yutuq' ishlatiladi."
+    },
+    "kavaler": {
+        "uzbek": "ritsar, otliq",
+        "info": "Kavaler so‘zi fransuzcha 'chevalier' (otliq jangchi) dan kelgan. O‘zbek tilida 'ritsar' yoki 'otliq' ishlatiladi."
+    },
+    "konsensus": {
+        "uzbek": "kelishuv",
+        "info": "Konsensus so‘zi lotincha 'consensus' (umumiy fikr) dan kelgan. O‘zbek tilida 'kelishuv' ishlatiladi."
+    },
+    "kontakt": {
+        "uzbek": "aloqa",
+        "info": "Kontakt so‘zi lotincha 'contactus' (aloqa, teginish) dan kelgan. O‘zbek tilida 'aloqa' ishlatiladi."
+    },
+    "kontekst": {
+        "uzbek": "mazmuniy bog‘liqlik",
+        "info": "Kontekst so‘zi lotincha 'contextus' (bog‘lanish) dan kelgan. O‘zbek tilida 'mazmuniy bog‘liqlik' ishlatiladi."
+    },
+    "konspekt": {
+        "uzbek": "qisqa yozuv",
+        "info": "Konspekt so‘zi lotincha 'conspectus' (qisqa ko‘rinish) dan kelgan. O‘zbek tilida 'qisqa yozuv' ishlatiladi."
+    },
+    "konferensiya": {
+        "uzbek": "anjuman",
+        "info": "Konferensiya so‘zi lotincha 'conferentia' (yig‘ilish) dan kelgan. O‘zbek tilida 'anjuman' ishlatiladi."
+    },
+    "lift": {
+        "uzbek": "ko‘taruvchi qurilma",
+        "info": "Lift so‘zi inglizcha 'lift' (ko‘tarish) dan kelgan. O‘zbek tilida 'ko‘taruvchi qurilma' ishlatiladi."
+    },
+    "magazin": {
+        "uzbek": "do‘kon",
+        "info": "Magazin so‘zi fransuzcha 'magasin' (do‘kon, ombor) dan kelgan. O‘zbek tilida 'do‘kon' ishlatiladi."
+    },
+    "maldiv": {
+        "uzbek": "orollar davlati",
+        "info": "Maldiv so‘zi inglizcha 'Maldives' (orollar nomi) dan kelgan. O‘zbek tilida 'orollar davlati' deb ishlatiladi."
+    },
+    "manageriya": {
+        "uzbek": "boshqaruv tizimi",
+        "info": "Manageriya so‘zi inglizcha 'managerial' (boshqaruvga oid) dan kelgan. O‘zbek tilida 'boshqaruv tizimi' ishlatiladi."
+    },
+    "marafon": {
+        "uzbek": "uzoq yugurish",
+        "info": "Marafon so‘zi yunoncha 'marathon' (uzoq masofa yugurish) dan kelgan. O‘zbek tilida 'uzoq yugurish' ishlatiladi."
+    },
+    "muzej": {
+        "uzbek": "ko‘rgazma uyi",
+        "info": "Muzej so‘zi fransuzcha 'musée' (ko‘rgazma joyi) dan kelgan. O‘zbek tilida 'ko‘rgazma uyi' ishlatiladi."
+    },
+    "obelisk": {
+        "uzbek": "to‘g‘ri ustun yodgorlik",
+        "info": "Obelisk so‘zi yunoncha 'obeliskos' (shtrix shaklidagi yodgorlik) dan kelgan. O‘zbek tilida 'to‘g‘ri ustun yodgorlik' ishlatiladi."
+    },
+    "operator": {
+        "uzbek": "amal bajaruvchi",
+        "info": "Operator so‘zi lotincha 'operator' (ish bajaruvchi) dan kelgan. O‘zbek tilida 'amal bajaruvchi' ishlatiladi."
+    },
+    "optika": {
+        "uzbek": "yorug‘lik ilmi",
+        "info": "Optika so‘zi yunoncha 'optikos' (yorug‘lik bilan bog‘liq) dan kelgan. O‘zbek tilida 'yorug‘lik ilmi' ishlatiladi."
+    },
+    "panel": {
+        "uzbek": "qoplama taxta",
+        "info": "Panel so‘zi fransuzcha 'panneau' (yassi taxta) dan kelgan. O‘zbek tilida 'qoplama taxta' ishlatiladi."
+    },
+    "park": {
+        "uzbek": "sayilgoh",
+        "info": "Park so‘zi fransuzcha 'parc' (bog‘, dam olish joyi) dan kelgan. O‘zbek tilida 'sayilgoh' ishlatiladi."
+    },
+    "pasport": {
+        "uzbek": "shaxs guvohnomasi",
+        "info": "Pasport so‘zi fransuzcha 'passeport' (o‘tish hujjati) dan kelgan. O‘zbek tilida 'shaxs guvohnomasi' ishlatiladi."
+    },
+    "plastik": {
+        "uzbek": "qotma massa",
+        "info": "Plastik so‘zi yunoncha 'plastikos' (shakllanuvchan) dan kelgan. O‘zbek tilida 'qotma massa' ishlatiladi."
+    },
+    "platforma": {
+        "uzbek": "maydoncha",
+        "info": "Platforma so‘zi fransuzcha 'plateforme' (tekis maydon) dan kelgan. O‘zbek tilida 'maydoncha' ishlatiladi."
+    },
+    "poliklinika": {
+        "uzbek": "davolash markazi",
+        "info": "Poliklinika so‘zi yunoncha 'poli' (ko‘p) va 'klinike' (davolash) dan kelgan. O‘zbek tilida 'davolash markazi' ishlatiladi."
+    },
+    "prezident": {
+        "uzbek": "davlat rahbari",
+        "info": "Prezident so‘zi lotincha 'praesidens' (rahbar) dan kelgan. O‘zbek tilida 'davlat rahbari' ishlatiladi."
+    },
+    "prokuror": {
+        "uzbek": "ayblovchi vakil",
+        "info": "Prokuror so‘zi lotincha 'procurator' (vakil) dan kelgan. O‘zbek tilida 'ayblovchi vakil' ishlatiladi."
+    },
+    "advokat": {
+        "uzbek": "himoiyachi",
+        "info": "Advokat so‘zi lotincha 'advocatus' (yordamchi) dan kelgan. O‘zbek tilida 'himoiyachi' ishlatiladi."
+    },
+    "notarius": {
+        "uzbek": "hujjat tasdiqlovchi",
+        "info": "Notarius so‘zi lotincha 'notarius' (yozuvchi) dan kelgan. O‘zbek tilida 'hujjat tasdiqlovchi' ishlatiladi."
+    },
+    "sudya": {
+        "uzbek": "hakim, hukm chiqaruvchi",
+        "info": "Sudya so‘zi arabcha 'suddiy' (hakam) dan kelgan. O‘zbek tilida 'hakim' yoki 'hukm chiqaruvchi' ishlatiladi."
+    },
+    "tribunal": {
+        "uzbek": "harbiy sud",
+        "info": "Tribunal so‘zi lotincha 'tribunal' (sud majlisi) dan kelgan. O‘zbek tilida 'harbiy sud' ishlatiladi."
+    },
+    "deputat": {
+        "uzbek": "vakil",
+        "info": "Deputat so‘zi lotincha 'deputatus' (vakil) dan kelgan. O‘zbek tilida 'vakil' ishlatiladi."
+    },
+    "senator": {
+        "uzbek": "kengash a’zosi",
+        "info": "Senator so‘zi lotincha 'senator' (keksalar kengashi) dan kelgan. O‘zbek tilida 'kengash a’zosi' ishlatiladi."
+    },
+    "parlament": {
+        "uzbek": "qonun chiqaruvchi organ",
+        "info": "Parlament so‘zi fransuzcha 'parlement' (muhokama joyi) dan kelgan. O‘zbek tilida 'qonun chiqaruvchi organ' ishlatiladi."
+    },
+    "konstitutsiya": {
+        "uzbek": "asosiy qonun",
+        "info": "Konstitutsiya so‘zi lotincha 'constitutio' (tuzum) dan kelgan. O‘zbek tilida 'asosiy qonun' ishlatiladi."
+    },
+    "referendum": {
+        "uzbek": "umumnarodiy ovoz berish",
+        "info": "Referendum so‘zi lotincha 'referre' (ortga qaytarish, ovoz berish) dan kelgan. O‘zbek tilida 'umumnarodiy ovoz berish' ishlatiladi."
+    },
+    "demokrat": {
+        "uzbek": "xalq hokimiyati tarafdori",
+        "info": "Demokrat so‘zi yunoncha 'demos' (xalq) va 'kratia' (hokimiyat) dan kelgan. O‘zbek tilida 'xalq hokimiyati tarafdori' ishlatiladi."
+    },
+    "respublika": {
+        "uzbek": "xalq davlati",
+        "info": "Respublika so‘zi lotincha 'res publica' (umumiy ish) dan kelgan. O‘zbek tilida 'xalq davlati' ishlatiladi."
+    },
+    "monarxiya": {
+        "uzbek": "shohlik",
+        "info": "Monarxiya so‘zi yunoncha 'monarkhia' (yagona boshqaruv) dan kelgan. O‘zbek tilida 'shohlik' ishlatiladi."
+    },
+    "imperiya": {
+        "uzbek": "saltanat",
+        "info": "Imperiya so‘zi lotincha 'imperium' (buyuk hokimiyat) dan kelgan. O‘zbek tilida 'saltanat' ishlatiladi."
+    },
+    "kolonizatsiya": {
+        "uzbek": "mustamlakachilik",
+        "info": "Kolonizatsiya so‘zi lotincha 'colonia' (joylashuv) dan kelgan. O‘zbek tilida 'mustamlakachilik' ishlatiladi."
+    },
+    "revolyutsiya": {
+        "uzbek": "to‘ntarish, islohot",
+        "info": "Revolyutsiya so‘zi lotincha 'revolutio' (aylanish, o‘zgarish) dan kelgan. O‘zbek tilida 'to‘ntarish' yoki 'islohot' ishlatiladi."
+    },
+    "evolyutsiya": {
+        "uzbek": "taraqqiyot",
+        "info": "Evolyutsiya so‘zi lotincha 'evolutio' (rivojlanish) dan kelgan. O‘zbek tilida 'taraqqiyot' ishlatiladi."
+    },
+    "statistika": {
+        "uzbek": "hisob-kitob",
+        "info": "Statistika so‘zi lotincha 'status' (holat) dan kelgan. O‘zbek tilida 'hisob-kitob' ishlatiladi."
+    },
+    "analitika": {
+        "uzbek": "tahlil",
+        "info": "Analitika so‘zi yunoncha 'analytikos' (tahlil qilish) dan kelgan. O‘zbek tilida 'tahlil' ishlatiladi."
+    },
+    "matematika": {
+        "uzbek": "hisob ilmi",
+        "info": "Matematika so‘zi yunoncha 'mathematikos' (hisoblash ilmi) dan kelgan. O‘zbek tilida 'hisob ilmi' ishlatiladi."
+    },
+    "fizika": {
+        "uzbek": "tabiyat ilmi",
+        "info": "Fizika so‘zi yunoncha 'physis' (tabiat) dan kelgan. O‘zbek tilida 'tabiyat ilmi' ishlatiladi."
+    },
+    "kimyo": {
+        "uzbek": "moddalar ilmi",
+        "info": "Kimyo so‘zi arabcha 'al-kimiya' (moddalar o‘zgarishi) dan kelgan. O‘zbek tilida 'moddalar ilmi' ishlatiladi."
+    },
+    "biologiya": {
+        "uzbek": "hayot ilmi",
+        "info": "Biologiya so‘zi yunoncha 'bios' (hayot) va 'logos' (ilmi) dan kelgan. O‘zbek tilida 'hayot ilmi' ishlatiladi."
+    },
+    "astronomiya": {
+        "uzbek": "yulduzlar ilmi",
+        "info": "Astronomiya so‘zi yunoncha 'astron' (yulduz) va 'nomos' (qonun) dan kelgan. O‘zbek tilida 'yulduzlar ilmi' ishlatiladi."
+    },
+    "geografiya": {
+        "uzbek": "yer tavsifi",
+        "info": "Geografiya so‘zi yunoncha 'geo' (yer) va 'graphia' (tavsif) dan kelgan. O‘zbek tilida 'yer tavsifi' ishlatiladi."
+    },
+    "geologiya": {
+        "uzbek": "yer qatlami ilmi",
+        "info": "Geologiya so‘zi yunoncha 'geo' (yer) va 'logos' (ilmi) dan kelgan. O‘zbek tilida 'yer qatlami ilmi' ishlatiladi."
+    },
+    "informatika": {
+        "uzbek": "axborotshunoslik",
+        "info": "Informatika so‘zi fransuzcha 'informatique' (axborot ishlovi) dan kelgan. O‘zbek tilida 'axborotshunoslik' ishlatiladi."
+    },
+    "robot": {
+        "uzbek": "mashina odam",
+        "info": "Robot so‘zi chexcha 'robota' (mehnat, ish) dan kelgan. O‘zbek tilida 'mashina odam' ishlatiladi."
+    },
+    "dron": {
+        "uzbek": "uzoqdan boshqariladigan uchuvchi qurilma",
+        "info": "Dron so‘zi inglizcha 'drone' (uchuvchi qurilma) dan kelgan. O‘zbek tilida 'uzoqdan boshqariladigan uchuvchi qurilma' ishlatiladi."
+    },
+    "avtomat": {
+        "uzbek": "o‘z-o‘zidan ishlaydigan",
+        "info": "Avtomat so‘zi yunoncha 'automatos' (o‘z-o‘zidan harakatlanuvchi) dan kelgan. O‘zbek tilida 'o‘z-o‘zidan ishlaydigan' ishlatiladi."
+    },
+    "arsenal": {
+        "uzbek": "qurol ombori",
+        "info": "Arsenal so‘zi italyancha 'arsenale' (qurol saqlash joyi) dan kelgan. O‘zbek tilida 'qurol ombori' ishlatiladi."
+    },
+    "tank": {
+        "uzbek": "zirhli mashina",
+        "info": "Tank so‘zi inglizcha 'tank' (zirhli transport) dan kelgan. O‘zbek tilida 'zirhli mashina' ishlatiladi."
+    },
+    "samolyot": {
+        "uzbek": "uchish apparati",
+        "info": "Samolyot so‘zi ruscha 'samolyot' (o‘zi uchuvchi) dan kelgan. O‘zbek tilida 'uchish apparati' ishlatiladi."
+    },
+    "vertolyot": {
+        "uzbek": "aylanma qanotli uchuvchi",
+        "info": "Vertolyot so‘zi ruscha 'vertolyot' (aylanma qanot) dan kelgan. O‘zbek tilida 'aylanma qanotli uchuvchi' ishlatiladi."
+    },
+    "raket": {
+        "uzbek": "uzoqqa uchuvchi qurol",
+        "info": "Raket so‘zi italyancha 'rocchetto' (uzoqqa uchuvchi) dan kelgan. O‘zbek tilida 'uzoqqa uchuvchi qurol' ishlatiladi."
+    },
+    "satelit": {
+        "uzbek": "sun’iy yo‘ldosh",
+        "info": "Satelit so‘zi inglizcha 'satellite' (yo‘ldosh) dan kelgan. O‘zbek tilida 'sun’iy yo‘ldosh' ishlatiladi."
+    },
+    "astronavt": {
+        "uzbek": "kosmos sayohatchisi",
+        "info": "Astronavt so‘zi yunoncha 'astron' (yulduz) va 'nautes' (sayohatchi) dan kelgan. O‘zbek tilida 'kosmos sayohatchisi' ishlatiladi."
+    },
+    "kosmonavt": {
+        "uzbek": "kosmos uchuvchisi",
+        "info": "Kosmonavt so‘zi ruscha 'kosmonavt' (kosmosda uchuvchi) dan kelgan. O‘zbek tilida 'kosmos uchuvchisi' ishlatiladi."
+    },
+    "galaktika": {
+        "uzbek": "yulduzlar tizimi",
+        "info": "Galaktika so‘zi yunoncha 'galaxias' (yulduzli yo‘l) dan kelgan. O‘zbek tilida 'yulduzlar tizimi' ishlatiladi."
+    },
+    "planet": {
+        "uzbek": "sayyora",
+        "info": "Planet so‘zi yunoncha 'planetes' (sayohatchi yulduz) dan kelgan. O‘zbek tilida 'sayyora' ishlatiladi."
+    },
+    "kometa": {
+        "uzbek": "quyosh atrofida aylanuvchi jismlar",
+        "info": "Kometa so‘zi yunoncha 'kometes' (uzun sochli yulduz) dan kelgan. O‘zbek tilida 'quyosh atrofida aylanuvchi jismlar' ishlatiladi."
+    },
+    "meteorit": {
+        "uzbek": "yerga tushuvchi kosmik tosh",
+        "info": "Meteorit so‘zi yunoncha 'meteoros' (havoda ko‘tarilgan) dan kelgan. O‘zbek tilida 'yerga tushuvchi kosmik tosh' ishlatiladi."
+    },
+    "olimpiada": {
+        "uzbek": "xalqaro sport musobaqasi",
+        "info": "Olimpiada so‘zi yunoncha 'Olympiada' (qadimiy musobaqa) dan kelgan. O‘zbek tilida 'xalqaro sport musobaqasi' ishlatiladi."
+    },
+    "sport": {
+        "uzbek": "jismoniy mashg‘ulot",
+        "info": "Sport so‘zi inglizcha 'sport' (jismoniy faollik) dan kelgan. O‘zbek tilida 'jismoniy mashg‘ulot' ishlatiladi."
+    },
+    "tennis": {
+        "uzbek": "raketka o‘yini",
+        "info": "Tennis so‘zi fransuzcha 'tennis' (raketka bilan o‘ynaladigan o‘yin) dan kelgan. O‘zbek tilida 'raketka o‘yini' ishlatiladi."
+    },
+    "basketbol": {
+        "uzbek": "savatli to‘p o‘yini",
+        "info": "Basketbol so‘zi inglizcha 'basketball' (savat to‘pi) dan kelgan. O‘zbek tilida 'savatli to‘p o‘yini' ishlatiladi."
+    },
+    "voleybol": {
+        "uzbek": "to‘pni havoda o‘yini",
+        "info": "Voleybol so‘zi inglizcha 'volleyball' (havo to‘pi) dan kelgan. O‘zbek tilida 'to‘pni havoda o‘yini' ishlatiladi."
+    },
+    "gimnastika": {
+        "uzbek": "jismoniy mashqlar",
+        "info": "Gimnastika so‘zi yunoncha 'gymnastikos' (jismoniy mashq) dan kelgan. O‘zbek tilida 'jismoniy mashqlar' ishlatiladi."
+    },
+    "trampolin": {
+        "uzbek": "sakrash qurilmasi",
+        "info": "Trampolin so‘zi inglizcha 'trampoline' (sakrash moslamasi) dan kelgan. O‘zbek tilida 'sakrash qurilmasi' ishlatiladi."
+    },
+    "marafon": {
+        "uzbek": "uzoq yugurish",
+        "info": "Marafon so‘zi yunoncha 'marathon' (uzoq masofa yugurish) dan kelgan. O‘zbek tilida 'uzoq yugurish' ishlatiladi."
+    }
+}
